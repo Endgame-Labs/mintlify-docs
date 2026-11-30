@@ -116,7 +116,7 @@ Each entry file contains:
 - A title heading (# Title)
 - Bullet points describing the changes
 - Links section with references to:
-  - GitHub PR (e.g., https://github.com/Endgame-Labs/cerebro/pull/XXXX)
+  - GitHub PR (e.g., https://github.com/Endgame-Labs/vorian/pull/XXXX)
   - Linear issues (e.g., https://linear.app/endgame/issue/END-XXXX)
 
 Example entry:
@@ -129,7 +129,7 @@ Example entry:
 - Assign user roles.
 
 Links:
-https://github.com/Endgame-Labs/cerebro/pull/5194
+https://github.com/Endgame-Labs/vorian/pull/5194
 https://linear.app/endgame/issue/END-4107
 ```
 
