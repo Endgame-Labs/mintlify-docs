@@ -15,21 +15,35 @@ Connect Confluence so Endgame can use the pages in your Confluence spaces as kno
 
 1. In [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations), find Confluence and click **Connect**. You can search for "Confluence", or choose **Available** to show only integrations you haven't connected yet.
 2. Sign in to Confluence and approve access.
+3. You'll come back to the Confluence page in Endgame, with a dialog open. If your account can reach more than one Atlassian site, choose the one to sync under **Site**.
+4. Under **Spaces**, turn on each space you want to sync. All pages in a space you add sync to Endgame. Personal spaces aren't listed.
+5. Click **Connect**.
 
-You'll come back to the Confluence page in Endgame, which shows **Connected** at the top, so you can choose which spaces to sync.
+The Confluence page shows **Connected** at the top, and the first sync starts shortly.
 
 ## Choose spaces to sync
 
-- **Add a space:** in **Add a space**, select a space and click **Add**. All pages in a space you add sync to Endgame. Personal spaces aren't listed.
-- **Remove a space:** in **Linked spaces**, open the ⋮ menu next to the space and click **Remove space**, then **Remove**. Endgame stops syncing it and removes its pages from Knowledge.
+On the Confluence page, **Configuration** lists the spaces Endgame syncs.
 
-<Frame caption="Linked spaces lists the Confluence spaces Endgame syncs, and who linked each one.">
-  <img
-    src="/images/confluence-spaces-10-23-26.png"
-    alt="Add a space picker with an Add button, and two linked spaces showing who linked each one and when"
-    className="rounded-lg"
-  />
-</Frame>
+- **Add a space:** click **Add**, turn on each space you want, then click **Save**.
+- **Remove a space:** click the trash icon next to it, click **Save**, then **Remove and save**. Endgame stops syncing it and removes its pages from Knowledge.
+
+Saving starts a sync with your changes. To sync right away or pause syncing, see [Sync, pause and change settings](/integrations/overview#sync-pause-and-change-settings).
+
+<Accordion title="If your Confluence page shows Add a space and Linked spaces">
+  A Confluence connection made with the earlier page may still show it.
+
+  - **Add a space:** in **Add a space**, select a space and click **Add**. All pages in a space you add sync to Endgame. Personal spaces aren't listed.
+  - **Remove a space:** in **Linked spaces**, open the ⋮ menu next to the space and click **Remove space**, then **Remove**. Endgame stops syncing it and removes its pages from Knowledge.
+
+  <Frame caption="Linked spaces lists the Confluence spaces Endgame syncs, and who linked each one.">
+    <img
+      src="/images/confluence-spaces-10-23-26.png"
+      alt="Add a space picker with an Add button, and two linked spaces showing who linked each one and when"
+      className="rounded-lg"
+    />
+  </Frame>
+</Accordion>
 
 ## Find Confluence content in Knowledge
 

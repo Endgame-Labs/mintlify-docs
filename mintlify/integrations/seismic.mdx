@@ -1,67 +1,68 @@
 ---
 title: "Seismic"
-description: "Sync content, engagement data and usage history from Seismic."
+description: "Sync content from the Seismic Teamsites you choose."
 icon: "/images/integrations/seismic.svg"
 ---
 
-Connect Seismic so Endgame can use your enablement content as knowledge and learn from how buyers engage with it. You choose whether to sync engagement data, content, or both, and which Teamsites to sync content from.
+Connect Seismic so Endgame can use the enablement content in your Seismic Library Teamsites as knowledge. You choose which Teamsites to sync, and can leave out some of their folders.
 
 ## Before you start
 
 - You need to be an Endgame admin, with access to your Seismic admin settings.
-- You'll need four things from your Seismic admin settings:
-  - **Tenant:** your Seismic tenant name, from your Seismic URL.
+- You'll need three things from your Seismic admin settings:
+  - **Tenant:** your Seismic tenant name, the part before `.seismic.com` in your Seismic URL, like `acme`.
   - **Client ID** and **Client secret:** your OAuth client credentials.
-  - **Delegation user ID:** the Seismic user ID Endgame uses for API delegation.
 
 ## Connect Seismic
 
 1. In [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations), find Seismic and click **Connect**.
-2. Enter your **Tenant**, **Client ID**, **Client secret**, and **Delegation user ID**, then click **Connect**.
+2. Enter your **Tenant**, **Client ID** and **Client secret**.
+3. Once you've entered them, Endgame lists your Library Teamsites under **Teamsites**. Turn on each Teamsite you want to sync. If the list doesn't appear, click **List from Seismic**.
+4. Click **Connect**.
 
-<Frame caption="Connecting Seismic needs your tenant, OAuth client ID and secret, and a delegation user ID.">
-  <img
-    src="/images/seismic-connect-dialog-10-20-26.png"
-    alt="Connect Seismic dialog with Tenant, Client ID, Client secret, and Delegation user ID fields"
-    className="rounded-lg"
-  />
-</Frame>
+Endgame opens the Seismic page, and the first sync starts shortly. A Seismic connection made from this page syncs Teamsite content only. It doesn't sync engagement data from Seismic Reporting.
 
-Endgame opens the Seismic page so you can choose what to sync.
+## Choose Teamsites and folders
 
-## Choose what to sync
+On the Seismic page, **Configuration** lists the Teamsites Endgame syncs.
 
-The Seismic page has two sections, each with its own on/off switch.
+- **Add a Teamsite:** click **Add**, turn on each Teamsite you want, then click **Save**.
+- **Leave out some folders:** under **Folders**, turn off any folder you don't want, then click **Save**. Turning off a folder leaves out everything in it. Content Endgame already synced from it stays in Endgame. To pick up folders added in Seismic since, click **List from Seismic**.
+- **Remove a Teamsite:** click the trash icon next to it, click **Save**, then **Remove and save**. Content Endgame already synced from it stays in Endgame.
 
-- **Engagement data** syncs analytics from Seismic Reporting, like LiveSend sessions, content usage, and Digital Sales Room engagement. It syncs every 30 minutes and needs no setup.
-- **Content sync** brings enablement materials from your Seismic Library Teamsites into Endgame as knowledge. Choose the Teamsites below.
+Saving starts a sync with your changes. To sync right away or pause syncing, see [Sync, pause and change settings](/integrations/overview#sync-pause-and-change-settings).
 
-## Choose Teamsites to sync
+<Accordion title="If your Seismic page shows Engagement data and Content sync">
+  A Seismic connection made with the earlier page may still show it. That page has two sections, each with its own on/off switch.
 
-With **Content sync** on:
+  - **Engagement data** syncs analytics from Seismic Reporting, like LiveSend sessions, content usage, and Digital Sales Room engagement. It syncs every 30 minutes and needs no setup.
+  - **Content sync** brings enablement materials from your Seismic Library Teamsites into Endgame as knowledge.
 
-1. In **Add a Teamsite**, select a Teamsite and click **Add**. It appears in **Synced Teamsites**.
-2. To leave out some folders, click **Discover folders** next to the Teamsite so Endgame can scan its folders. Then click the folder count in the **Folders** column (for example, "12/12 included") and turn off the folders you don't want. Turning off a folder also turns off the folders inside it. Changes apply on the next sync.
+  With **Content sync** on:
 
-You can manage each Teamsite in **Synced Teamsites**:
+  1. In **Add a Teamsite**, select a Teamsite and click **Add**. It appears in **Synced Teamsites**.
+  2. To leave out some folders, click **Discover folders** next to the Teamsite so Endgame can scan its folders. Then click the folder count in the **Folders** column (for example, "12/12 included") and turn off the folders you don't want. Turning off a folder also turns off the folders inside it. Changes apply on the next sync.
 
-- **Rescan** picks up folders added in Seismic since the last scan.
-- **Disable** stops syncing the Teamsite. Content Endgame already synced from it stays in Endgame. Click **Enable** to start again.
-- **Remove** stops syncing the Teamsite, after you confirm. Content Endgame already synced from it stays in Endgame.
+  You can manage each Teamsite in **Synced Teamsites**:
 
-<Frame caption="Click a Teamsite's folder count to choose which of its folders Endgame syncs.">
-  <img
-    src="/images/seismic-content-sync-10-23-26.png"
-    alt="Content sync section with one synced Teamsite and its folder list open, showing one folder turned off"
-    className="rounded-lg"
-  />
-</Frame>
+  - **Rescan** picks up folders added in Seismic since the last scan.
+  - **Disable** stops syncing the Teamsite. Content Endgame already synced from it stays in Endgame. Click **Enable** to start again.
+  - **Remove** stops syncing the Teamsite, after you confirm. Content Endgame already synced from it stays in Endgame.
+
+  <Frame caption="Click a Teamsite's folder count to choose which of its folders Endgame syncs.">
+    <img
+      src="/images/seismic-content-sync-10-23-26.png"
+      alt="Content sync section with one synced Teamsite and its folder list open, showing one folder turned off"
+      className="rounded-lg"
+    />
+  </Frame>
+</Accordion>
 
 ## Update credentials or disconnect
 
 Use the **Connection** section at the bottom of the Seismic page. See [Manage a connected integration](/integrations/overview#manage-a-connected-integration).
 
-- **Manage credentials** opens the same dialog as connecting, with nothing prefilled. You can change credentials while Seismic stays connected, without disconnecting first.
+- **Manage credentials** opens a dialog for new credentials, with nothing prefilled. You can change credentials while Seismic stays connected, without disconnecting first.
 - **Disconnect** stops syncing data from Seismic. To reconnect later, you'll need your OAuth credentials again.
 
 ## Need help or have feedback?
