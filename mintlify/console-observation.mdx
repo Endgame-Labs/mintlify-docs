@@ -81,15 +81,11 @@ The **Context added** view tracks what your team has written back to the context
 
 ## Agent sessions
 
-The **Agent sessions** view summarizes how your team and its connected agents are using Endgame over the last 7, 30, or 90 days:
+The **Agent sessions** view shows how your team and its connected agents are using Endgame over the past 7, 30, or 90 days. It opens on 30 days. To change the range, pick **7 days**, **30 days**, or **90 days** next to the page title.
 
-- **Active users** — how many people used Endgame during the selected window
-- **Agent sessions** — how many sessions connected agents ran
-- **Tool calls** — how many individual tool calls those sessions made
+The **Activity** chart breaks agent sessions down by agent for each day (each week when you pick 90 days), in your organization's timezone, so you can see which surfaces your team relies on — Claude, ChatGPT, the Endgame CLI, Digests, and more. Automated traffic is included in these numbers.
 
-Below the totals, the **Activity** chart breaks agent sessions down by agent for each day, in your organization's timezone, so you can see which surfaces your team relies on — Claude, ChatGPT, the Endgame CLI, Digests, and more. Automated traffic is included in these numbers.
-
-The **Agent activity** table below records what agents did with your data, with one row per session. Each row shows when the session ran, the user it belonged to, the agent it came from, the goal the agent was pursuing, and how many tool calls it made. Use the **User** and **Agent** filters to narrow the list, and click any row to open the full trace for that session.
+The **Agent activity** table below records what agents did with your data, with one row per session. Each row shows when the session ran, the user it belonged to, the agent it came from, the goal the agent was pursuing, and how many tool calls it made. The table shows 10 sessions at a time; click **Load more** to see more. Use the **User** and **Agent** filters to narrow the list, and click any row to open the full trace for that session.
 
 <Frame caption="Agent sessions view in the Console">
   <img
@@ -101,9 +97,9 @@ The **Agent activity** table below records what agents did with your data, with 
 
 ## Automations
 
-The **Automations** view shows the API keys and applications running against Endgame on your organization's behalf, over the last 7, 30, or 90 days. The **Activity** chart breaks sessions down by automation for each day, so you can see which automations are running and how often.
+The **Automations** view shows the API keys and applications running against Endgame on your organization's behalf, over the last 7, 30, or 90 days. The **Activity** chart breaks sessions down by automation for each day (each week when you pick 90 days), so you can see which automations are running and how often.
 
-The **Automations** table lists each automation with its sessions over the last 30 days, its kind (such as API key), the person who owns it, when it was created, and when it was last active. Use it to find automations that are no longer running, or to see who to contact about one.
+The **Automations** table lists each automation with its sessions over the range you picked, its kind (such as API key), the person who owns it, when it was created, and when it was last active. Use it to find automations that are no longer running, or to see who to contact about one.
 
 <Frame caption="Automations view in the Console">
   <img
