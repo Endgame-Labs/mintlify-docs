@@ -16,6 +16,8 @@ You have multiple options for user authentication that can be enabled or configu
 
 Click **Invite users** at the top right of the Users page and enter the email(s) for users you wish to send an invitation. Set the [role](/user-management#user-roles) for the user(s) you are inviting. You can only send invitations for one role at a time, so if you want to invite a mix of members and admins, you must do this in two separate actions. You will be able to monitor which users have accepted invitations in this view.
 
+Endgame skips any email that already belongs to an active user, already has a pending invitation that hasn't expired, or belongs to a deactivated user. It sends the other invitations and tells you which emails it skipped and why. To bring back a deactivated user, click the three dots on their row in the Users table and select **Reactivate user**.
+
 <Frame caption="User invite modal">
   <img
     src="../images/user-invite-modal-03-27-26.png"
