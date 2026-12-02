@@ -25,32 +25,41 @@ For more detail, see Zendesk's guide to [managing access to the Zendesk API](htt
 ## Connect Zendesk
 
 1. In [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations), find Zendesk and click **Connect**.
-2. Enter your **Subdomain**, **Admin email** and **API token**, then click **Connect**.
+2. Enter your **Subdomain** and **Admin email**, then paste your token into **API token**.
+3. Once you've entered the API token, Endgame lists your Help Center sections under **Sections**, each with its category. Turn on each section you want to sync. If the list doesn't appear, click **List from Zendesk**.
+4. Click **Connect**.
 
-<Frame caption="Connecting Zendesk needs your subdomain, an admin email and an API token.">
-  <img
-    src="/images/zendesk-connect-11-18-26.png"
-    alt="Connect Zendesk dialog with empty Subdomain, Admin email and API token fields"
-    className="rounded-lg"
-  />
-</Frame>
-
-Endgame opens the Zendesk page, which shows **Connected** at the top, so you can choose which Help Center sections to sync.
+Endgame opens the Zendesk page, and the first sync starts shortly.
 
 ## What Endgame syncs
 
-- **Support tickets:** tickets and their comments, along with the Zendesk users, organizations and CSAT ratings tied to them. These sync automatically every few minutes. You don't need to choose anything.
+- **Support tickets:** tickets and their comments. These sync automatically every few minutes. You don't need to choose anything.
 - **Help Center articles:** published articles from the sections you choose. Drafts aren't synced. Articles sync about every 15 minutes, and right away when you add a section.
 
-**Sync status** on the Zendesk page shows when Endgame last synced and how many tickets, users, organizations, CSAT ratings and articles it has synced so far.
+The **Sync** section on the Zendesk page shows when Endgame last synced. To sync right away or pause syncing, see [Sync, pause and change settings](/integrations/overview#sync-pause-and-change-settings).
 
 ## Choose Help Center sections to sync
 
-In **Help Center sections** on the Zendesk page, your Help Center categories are listed. Click a category to see its sections.
+On the Zendesk page, **Configuration** lists the Help Center sections Endgame syncs.
 
-- **Add a section:** click **Add** next to it. Endgame syncs the section's published articles and lists it in **Synced sections**.
-- **Pause a section:** turn off **Enabled** next to it in **Synced sections**. Endgame stops syncing new and updated articles from it, but keeps the articles it already synced.
-- **Remove a section:** click the trash icon next to it, then **Remove**. The section stops syncing, and its synced articles are removed from Endgame.
+- **Add a section:** click **Add**, turn on each section you want, then click **Save**.
+- **Remove a section:** click the trash icon next to it, click **Save**, then **Remove and save**. The section stops syncing, and its synced articles are removed from Endgame.
+
+Saving starts a sync with your changes.
+
+<Accordion title="If your Zendesk page shows Sync status and Help Center sections">
+  A Zendesk connection made with the earlier page may still show it.
+
+  **Sync status** shows when Endgame last synced and how many tickets, users, organizations, CSAT ratings and articles it has synced so far.
+
+  In **Help Center sections**, your Help Center categories are listed. Click a category to see its sections.
+
+  - **Add a section:** click **Add** next to it. Endgame syncs the section's published articles and lists it in **Synced sections**.
+  - **Pause a section:** turn off **Enabled** next to it in **Synced sections**. Endgame stops syncing new and updated articles from it, but keeps the articles it already synced.
+  - **Remove a section:** click the trash icon next to it, then **Remove**. The section stops syncing, and its synced articles are removed from Endgame.
+
+  On this page, **Manage credentials** opens the same dialog as connecting, with nothing prefilled. Enter your subdomain, admin email and a new API token.
+</Accordion>
 
 Synced articles appear in [**Settings** > **Organization** > **Knowledge**](https://app.endgame.io/settings/knowledge). To change which sections sync, use the Zendesk page, not Knowledge.
 
@@ -58,7 +67,7 @@ Synced articles appear in [**Settings** > **Organization** > **Knowledge**](http
 
 Use the **Connection** section at the bottom of the Zendesk page. See [Manage a connected integration](/integrations/overview#manage-a-connected-integration).
 
-- **Update credentials** opens the same dialog as connecting, with nothing prefilled. Enter your subdomain, admin email and a new API token, for example after you rotate the token in Zendesk.
+- **Manage credentials** opens a dialog for a new API token, with nothing prefilled, for example after you rotate the token in Zendesk.
 - **Disconnect** stops syncing tickets and Help Center articles from Zendesk.
 
 If the API token stops working, for example because it was deleted in Zendesk, the integration shows **Needs attention**. See [Fix a connection that needs attention](/integrations/overview#fix-a-connection-that-needs-attention).
