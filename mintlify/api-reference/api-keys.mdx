@@ -5,9 +5,11 @@ icon: "key-round"
 ---
 
 <Warning>
-  **Deprecation:** The Endgame REST API, including the `/threads` endpoints, has
-  been deprecated. API keys and machine-to-machine credentials are still
-  supported for connecting to the [Endgame MCP server](/features/mcp-server).
+  **Deprecation:** The Endgame REST API has been deprecated, and its `/threads`
+  endpoints are retired: requests to them return `410 Gone`. If you relied on
+  them, contact [support@endgame.io](mailto:support@endgame.io). API keys and
+  machine-to-machine credentials are still supported for connecting to the
+  [Endgame MCP server](/features/mcp-server).
 </Warning>
 
 Use API keys and machine-to-machine (M2M) credentials when an agent or automation needs to connect to the Endgame MCP server without a person signing in, such as a [Claude Managed Agent](/features/mcp-server#connect-via-claude-managed-agents-service-accounts), a scheduled job, or a CI pipeline. If a person is connecting their own AI assistant, they should sign in with their Endgame account instead -- see [Getting started](/features/mcp-server#getting-started).
