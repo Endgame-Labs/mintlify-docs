@@ -9,50 +9,32 @@ Connect Highspot so Endgame can use the content in your Highspot Spots as knowle
 ## Before you start
 
 - You need to be an Endgame admin and a Highspot administrator.
-- You'll need three things from Highspot, found in **User Settings** > **Developer**: your **API URL**, a **client key**, and a **client secret**.
+- You'll need a **client key** and a **client secret** from Highspot, found in **User Settings** > **Developer**. If your Highspot API URL isn't `https://api.highspot.com/v1.0`, copy it from the same page.
+- The client key needs view rights on each Spot you want to sync.
 
 ## Connect Highspot
 
 1. In [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations), find Highspot and click **Connect**.
-2. Enter your **API URL**, **Client key**, and **Client secret**, then click **Connect**.
+2. Enter your **Client key** and **Client secret**. Leave **API URL** empty unless your API URL is different, like `https://api-su2.highspot.com/v1.0`. Endgame only works with version 1.0 of the Highspot API.
+3. Once you've entered the client secret, Endgame lists your Spots under **Spots**. Turn on each Spot you want to sync. If the list doesn't appear, click **List from Highspot**.
+4. Click **Connect**.
 
-<Frame caption="Connecting Highspot needs your API URL, client key, and client secret.">
-  <img
-    src="/images/highspot-connect-dialog-10-20-26.png"
-    alt="Connect Highspot dialog with API URL, Client key, and Client secret fields"
-    className="rounded-lg"
-  />
-</Frame>
+Endgame opens the Highspot page, and the first sync starts shortly. Everything in the Spots you chose syncs as knowledge every 15 minutes, except spreadsheets (.csv, .tsv, .xls and .xlsx files), which Endgame skips.
 
-Endgame opens the Highspot page so you can choose what to sync.
+## Change which Spots sync
 
-## Choose Spots to sync
+On the Highspot page, **Configuration** lists the Spots Endgame syncs.
 
-- **Add a Spot:** in **Available Spots**, click **Add** next to each Spot you want. Everything in a Spot you add syncs as knowledge every 15 minutes.
-- **Pause a Spot:** in **Synced Spots**, click **Disable** to stop syncing new content from it. Click **Enable** to start again.
-- **Remove a Spot:** in **Synced Spots**, click **Remove**, then **Remove** to confirm. Endgame stops syncing the Spot. Content it already synced stays in Endgame.
+- **Add a Spot:** click **Add**, turn on each Spot you want, then click **Save**.
+- **Remove a Spot:** click the trash icon next to it, click **Save**, then **Remove and save**. Content Endgame already synced from that Spot stays in Endgame.
 
-<Frame caption="Click Add next to each Spot you want Endgame to sync.">
-  <img
-    src="/images/highspot-available-spots-10-23-26.png"
-    alt="Available Spots table listing Spots with their descriptions, item counts, and an Add button"
-    className="rounded-lg"
-  />
-</Frame>
-
-<Frame caption="Synced Spots lists the Spots Endgame syncs. Disable pauses a Spot, and Remove stops syncing it.">
-  <img
-    src="/images/highspot-synced-spots-10-23-26.png"
-    alt="Synced Spots table with one Spot enabled and one disabled, each with Disable or Enable and Remove buttons"
-    className="rounded-lg"
-  />
-</Frame>
+Saving starts a sync with your changes. To pause or sync right away, see [Sync, pause and change settings](/integrations/overview#sync-pause-and-change-settings).
 
 ## Update credentials or disconnect
 
 Use the **Connection** section at the bottom of the Highspot page. See [Manage a connected integration](/integrations/overview#manage-a-connected-integration).
 
-- **Manage credentials** opens the same dialog as connecting, with nothing prefilled.
+- **Manage credentials** opens a dialog for new credentials, with nothing prefilled.
 - **Disconnect** stops syncing content from Highspot. To reconnect later, you'll need your API credentials again.
 
 ## Need help or have feedback?

@@ -30,8 +30,8 @@ A check mark on an integration's logo means it's connected. A **Needs attention*
 
 1. In **Settings** > **Organization** > **Integrations**, find the integration and click **Connect**.
 2. Finish connecting. What happens next depends on the integration:
-   - **Integrations you sign in to** (Gong, Microsoft SharePoint, Microsoft Teams, Slack, Zoom, and Confluence) take you to that tool's sign-in page. Sign in and approve access, and you'll come back to Endgame.
-   - **Integrations that use credentials** (Chorus, Clari Copilot, Highspot, Looker, Notion, Seismic, Snowflake, and Zendesk) open a dialog. Enter the credentials from that tool and click **Connect**.
+   - **Integrations you sign in to** (Gong, Microsoft SharePoint, Microsoft Teams, Slack, Zoom, and Confluence) take you to that tool's sign-in page. Sign in and approve access, and you'll come back to Endgame. For Confluence and Microsoft SharePoint, a dialog then opens where you choose what to sync and click **Connect**.
+   - **Integrations that use credentials** (Chorus, Clari Copilot, Highspot, Looker, Notion, Sanity.io, Seismic, Snowflake, and Zendesk) open a dialog. Enter the credentials from that tool and click **Connect**. Some of them, like Highspot and Notion, also ask in the same dialog what to sync.
 3. Endgame opens the integration's page, where you can finish any setup it needs, like choosing which spaces, sites, or channels to sync.
 
 Salesforce is the exception: you normally connect it during onboarding, before you can use the rest of Endgame. It still appears in this list, so you can manage it later, unless your organization brings in Salesforce through Snowflake. See [Connect Salesforce during onboarding](/integrations/salesforce#connect-salesforce-during-onboarding).
@@ -63,9 +63,17 @@ The **Connection** section shows:
   Changing or disconnecting an integration changes what data Endgame can use for analysis and answers, for everyone in your organization.
 </Warning>
 
+## Sync, pause and change settings
+
+When you connect Chorus, Clari Copilot, Confluence, Highspot, Microsoft SharePoint, Notion, Sanity.io, Seismic or Zendesk, its page has a **Sync** section above **Connection**.
+
+- **Sync** shows when Endgame last synced and what that sync changed. Click **Sync now** to sync right away. **Pause** stops Endgame syncing from the integration until you click **Resume**. Content it already synced stays.
+- **Configuration**, on integrations that have settings, shows what you chose when you connected, like which Spots or spaces to sync. Change it and click **Save**, and a sync starts with your changes. If you take something out, Endgame asks you to confirm and tells you whether the content it synced from it is deleted or stays.
+- **Excluded** lists what you unlinked on the Knowledge page, which Endgame leaves out of syncs. Click **Restore**, and the next sync brings it back.
+
 ## Fix a connection that needs attention
 
-For Chorus, Highspot, Microsoft Teams, Notion, Seismic, Snowflake and Zendesk, Endgame can tell when the credentials it uses stop working, for example because a password changed or a key expired. It stops syncing from that integration and flags it:
+For Chorus, Clari Copilot, Confluence, Highspot, Microsoft SharePoint, Microsoft Teams, Notion, Sanity.io, Seismic, Snowflake and Zendesk, Endgame can tell when the credentials it uses stop working, for example because a password changed or a key expired. It stops syncing from that integration and flags it:
 
 - On the Integrations page, it shows **Needs attention** and a red **Reconnect** button.
 - On its own page, a message says it needs to be reconnected, and **Reconnect** appears at the top.
