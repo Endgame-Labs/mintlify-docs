@@ -23,10 +23,10 @@ An admin on your team usually connects your call recording platform during initi
 
 <Steps>
   <Step title="Check integration status">
-    Go to [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations) and choose **Connected** to show only the integrations your organization has connected. Your transcript source (Gong, Zoom, Chorus, or Clari Copilot) should be in the list with a check mark on its logo.
+    Go to [**Settings** > **Organization** > **Integrations**](https://app.endgame.io/settings/integrations) and choose **Connected** to show only the integrations your organization has connected. Your transcript source (Gong, Zoom, Chorus, Clari Copilot, or Microsoft Teams) should be in the list with a check mark on its logo.
 
     - **Not in the list?** It isn't connected yet. Follow the platform-specific steps below.
-    - **Shows Needs attention?** Its connection stopped working. See [Fix a connection that needs attention](/integrations/overview#fix-a-connection-that-needs-attention). Only Chorus is flagged this way. If transcripts stop arriving from Gong, Zoom or Clari Copilot, click **Manage**, then **Manage credentials** to sign in again (Gong, Zoom) or enter new API credentials (Clari Copilot).
+    - **Shows Needs attention?** Its connection stopped working. See [Fix a connection that needs attention](/integrations/overview#fix-a-connection-that-needs-attention). Only Chorus, Clari Copilot and Microsoft Teams are flagged this way. If transcripts stop arriving from Gong or Zoom, click **Manage**, then **Manage credentials** to sign in again.
 
     To see who connected it and when, click **Manage** and scroll to the **Connection** section at the bottom of its page. See [Connect and manage integrations](/integrations/overview) for more.
   </Step>
@@ -61,6 +61,10 @@ The connecting user must be a Clari Copilot Administrator, and your organization
   You must have Salesforce connected to Clari Copilot to provide account ID associations for call transcripts. Without this, Endgame cannot correctly link call data to Salesforce accounts.
 </Note>
 
+### Microsoft Teams
+
+Teams call transcripts come in through the Microsoft Teams integration, which also syncs messages from the channels you link to accounts. **Call transcripts** is turned on when you connect, but transcripts only sync after a Teams administrator does a one-time setup in your Microsoft tenant. See [Sync call transcripts](/integrations/microsoft-teams#sync-call-transcripts).
+
 ### Endgame Notetaker
 
 The Endgame Notetaker is a built-in option that joins your customer meetings and generates transcripts directly. An Endgame staff member must activate the Notetaker for your organization -- coordinate with your Sales Representative to enable it.
@@ -82,6 +86,7 @@ You've completed this module when at least one transcript source shows under **C
 - [Zoom Integration](/integrations/zoom)
 - [Chorus Integration](/integrations/chorus)
 - [Clari Copilot Integration](/integrations/clari-copilot)
+- [Microsoft Teams Integration](/integrations/microsoft-teams)
 - [Endgame Notetaker](/integrations/endgame-notetaker)
 
 ---
