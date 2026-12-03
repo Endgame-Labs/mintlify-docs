@@ -33,35 +33,22 @@ Connect Microsoft SharePoint so Endgame can use the documents in your SharePoint
   />
 </Frame>
 
-Endgame opens the Microsoft SharePoint page so you can choose what to sync.
+You'll come back to the Microsoft SharePoint page in Endgame, with a dialog open:
+
+1. Under **Site**, search for the SharePoint site that has the library you want, and pick it.
+2. Under **Libraries**, turn on each library you want to sync. To add libraries from another site, click **Change** under **Site** and pick that site.
+3. Click **Connect**.
+
+The first sync starts shortly, and then Endgame syncs your libraries every 15 minutes. If a file is removed from a library you sync, Endgame removes it too.
 
 ## Choose document libraries to sync
 
-1. In **Add document library**, search for the SharePoint site that has the library you want.
-2. Pick the site. Its document libraries are listed below it.
-3. Click **Select** next to each library you want to sync. To pick a different site, click **Change site**.
+On the Microsoft SharePoint page, **Configuration** lists the libraries Endgame syncs.
 
-<Frame caption="Pick a site, then click Select next to each document library you want to sync.">
-  <img
-    src="/images/sharepoint-add-document-library-10-23-26.png"
-    alt="Add document library with a SharePoint site chosen and its three document libraries listed, each with a Select button"
-    className="rounded-lg"
-  />
-</Frame>
+- **Add a library:** under **Site**, click **Change** and pick the site that has it. Under **Libraries**, click **Add**, turn on each library you want, then click **Save**.
+- **Remove a library:** click the trash icon next to it, click **Save**, then **Remove and save**. This also deletes the documents Endgame synced from that library.
 
-Endgame syncs a library as soon as you add it, and then every 15 minutes. If a file is removed from a library you sync, Endgame removes it too.
-
-Your libraries are listed in **Synced document libraries**, with their site, file count, and when they last synced. Click a library to see its files.
-
-To stop syncing a library, click the trash icon next to it, then click **Remove**. This also deletes the documents Endgame synced from that library.
-
-<Frame caption="Synced document libraries shows each library Endgame syncs and when it last synced.">
-  <img
-    src="/images/sharepoint-synced-document-libraries-10-28-26.png"
-    alt="Synced document libraries table with two libraries showing site, document library, file count, last synced time and a remove icon"
-    className="rounded-lg"
-  />
-</Frame>
+Saving starts a sync with your changes. To sync right away or pause syncing, see [Sync, pause and change settings](/integrations/overview#sync-pause-and-change-settings).
 
 <Note>
   Endgame _only_ syncs the document libraries you add here. It doesn't sync anything else in SharePoint.
